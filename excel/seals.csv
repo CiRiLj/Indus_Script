@@ -1,0 +1,695 @@
+Seal ID,Image,CIRIL,YOGESH,JEBIN,SANJAY,VASANTH,HEMANTH
+1,1.png,NUMBER,apostrophe,NUMBER,1,NUMBER,apostrophe
+2,2.png,NUMBER,quotes,NUMBER,double quotes ,Double quotes,Double quotes
+3,3.png,NUMBER,NUMBER,Stumps,WICKET,STUMPS,NUMBER
+4,4.png,NUMBER,NUMBER,NUMBER,data,parellel line ,NUMBER
+5,5.png,NUMBER,NUMBER,NUMBER,zebra cross ,straight line ,NUMBER
+6,6.png,road cross ,Lane line,NUMBER,fence,road cross,NUMBER
+7,7.png,BARCODE,BARCODE,BARCODE,Barcode,BARCODE,BARCODE
+12,12.png,Dotted line,Dotted line,Dotted line,ratio,dot line,Dot line 
+13,13.png,Plug In,charge pin,charging connector,plug pin,cable pin,Cable Pin
+14,14.png,bamboo,bamboo,bamboo,bamboo,bamboo,bamboo
+15,15.png,Cluster Lines,cluster lines,hand,two way,lane way,Lane Way
+16,16.png,Road Cross ,road with divider,zebra crossing,skeletal lines,road line,Road Line
+17,17.png,Loop,loop,8 lines,8 lines,8 lines,8 lines
+18,18.png,Grid Format,grid format,Two way lane,double way,two way line,Two way line
+19,19.png,Dark Bars,dark bars,Dark bars,shadow lines,darked lines,darked lines
+20,20.png,Railway,railway,Rail Track,rail path,train track,train track
+25,25.png,fired match stick,fired match stick,Fire stick,match stick,Match stick,match stick 
+26,26.png,formula F1,rain drops,Formula F1,droplets,water drop,Drop
+27,27.png,people,kolam,People,robot,people symbol,people
+28,28.png,drizzle,drizzle,Drizzle,drizzle,stick bottle,drizzle
+29,29.png,Steam,vapour,Steam,steam,evapourate,Vapour
+31,31.png,stick,stick,Stick,toothpicker,stick piece,stick
+32,32.png,wire,wire,Wire Copper,wire insulation,wire copper,copper wire
+33,33.png,copper wire,copper wire,Lane,lanes ,lanes ,lanes
+34,34.png,Road,road ,Road,road,road,road
+35,35.png,parallel lines,parallel lines,3 Way lane,side lines,insense,lines 
+36,36.png,barcode,fence,Barcode,bar code,barcode,barcode
+37,37.png,castle wall,castle wall,Pattern,scan pattern,pattern,wall
+39,39.png,bundle of sticks,bundle of sticks,Bundle of Sticks,cross stripes,scanning,stick
+41,41.png,lane,lane,Lane,lanes ,one vechicle,lane
+42,42.png,queue,queue,Waiting Lounge,waiting line,queue,stand lin
+44,44.png,shed,shed,Shed,shelter,cow shed,shed
+45,45.png,telephone,telephone,Telephone Booth,wire line,phone wire,stump wire
+46,46.png,branch,branch,Branch,floral branch,branch,root
+47,47.png,ball,ball,Burger,drum,ball,ball
+48,48.png,barcode,bar code,Scanner,scan code,players ground,scanner
+49,49.png,pot,pot,Pot,pot,pot,pot
+50,50.png,books,books,Barcode,burger,rack,rack
+51,51.png,wall,wall,Wall,compound,football post,wall
+55,55.png,Dotted line,Dotted line,Rain drops,rain drop,drops ,drops
+56,56.png,drizzle,drizzle,Drizzle,drizzle,drizzle,drizzle
+57,57.png,turning point,turning point,Curve Shape,curve marker,turning lane,curve
+58,58.png,door,door,Door handle,door handle,door ,door
+59,59.png,rain,light rain,Rain ,scratch,split,rain slash
+60,60.png,smiley,smiley,Elephant,elephant,tusky,elephant
+61,61.png,mirror lamda,mirror lamda,Lamda,hut,Hut,lamba
+62,62.png,lamba,lamda,lamba,lamba,lamba,lamba
+63,63.png,opposite lamda,opposite lambda,opposite lamda,oposite lambda,opposite lambda,opposite lambda
+64,64.png,letter Y,letter Y,letter Y,letter Y,letter Y,letter Y
+65,65.png,branch,branch,Branch,sub branch,stem branch,branch
+66,66.png,tick,tick,Tick,tick,tick,tick
+67,67.png,bird,bird ,Bird,bird,cuckoo,cuckoo
+68,68.png,divisor,divisor,Divisor,divisor,divide,divide
+69,69.png,double up arrow,double bow arrow,double javlin,javlin,spheare,two sword
+70,70.png,Arrrow,mattock,Arrow,katana,double sword,sword
+71,71.png,toy,javlin,Sword,toy,single sword,magic stick
+72,72.png,ballon,balloon,balloon with string,lolipop,lolipop,lolipop
+73,73.png,flyover,bridge,Narrow Bridge,turn over ,turn over,turnover
+74,74.png,cable dish,lamp post,cable dish ,antenna,cable dish,cable dish
+75,75.png,javelin,arrow,Upward,upward,upward,upward
+80,80.png,windmill,windmill,Windmill,windmill ,string ,string
+81,81.png,fork,wand,Street Light,fork,fork,light 
+82,82.png,compass,wind mill,Wind Mill,compass,magic stick ,stick
+83,83.png,kite,kite,kite,kite,kite,kite
+84,84.png,umbrella,man with bow,Arrow,umbrella,arrow ,arrow
+85,85.png,arrow lane,coconut tree,Coconut Tree,coconut tree,lane arrow ,arrow lane
+90,90.png,Man,man ,Single man,person ,single ,single person
+91,91.png,brothers,friends,Brothers,couple ,friends,friends
+92,92.png,Street Lamp,street lamp,Street Lamp,water image,fire lamp,lamp
+93,93.png,Walk,human,Walk,star,tower,tower
+94,94.png,Shaolin,girl,Shaolin,girl,girl ,girl
+95,95.png,Stop,man,Stop,walker,man,walk
+97,97.png,Gate,gatewall,Don,murder,fight,aero way
+98,98.png,Eeffil Tower,stickman,Eeffil Tower,runner,tower,hill tower 
+99,99.png,Security,archer,Security,security,security ,sevurity
+100,100.png,Monster,monster,Ghost,standing,ghost man,stand
+101,101.png,Entry,arrival,Right Curve,horn,push,curve
+102,102.png,Left Curve,evil,Left Curve,evil,leftturn,left curve
+103,103.png,Connection,connection,Moving,moving man,cracker,cracker
+104,104.png,Man,fan,Man,ascending,long leg,man
+105,105.png,Violin,siting,Violin,count lines,luggage man,string
+106,106.png,Women,kneeeling,Women,girl,girl,girl
+107,107.png,Men,male,Men,man,men,men
+110,110.png,Stick,stick boy,Stick Boy,building,jumping,jump
+111,111.png,Carrier,holding,Magnet,carrier,man magnet,holding
+112,112.png,Dustbin,offering,Dustbin,traveller,throw,dustbin
+113,113.png,Bag Holder,carrying,HandBag,bag holder,pin,holder
+114,114.png,Driving,trading,Driving,man driving,driving car,driving
+115,115.png,Exchanging,exchanging,Exchanging,exchanging,lungs ,exchange
+116,116.png,Giving,giving,Giving,giving,giving,giving
+117,117.png,Guard,guard,Guard,receiving,mirror ,give
+118,118.png,Lungs,pray,Lungs,lungs,cycling,luns
+119,119.png,Man With Paper,man with paper,Man With Paper,man with paper,paper man,dynamo
+121,121.png,Looking,object hold,Holding,looking,holding,folding
+122,122.png,Man With Drone,man with drone,Watching,watching,watching,watching
+123,123.png,Guards,slaves,Guards,guards,egypt,slaves
+125,125.png,Bow,bow,Bow,bow,archery,bow
+126,126.png,Bow,bow,Bow,bow,bow,bow
+127,127.png,Fight,fight,Warrior,warrior,fight,fight
+128,128.png,Man With Flower,man with flower,Man with Flower,man with flower,propose,flower man
+129,129.png,Cheer Girl,cheer girl,Cheer Girl,cheer girl,ipl dance,cheer girl
+130,130.png,Man With Comb,man with comb,Man With Comb,man with comb,man with comb,man with comb
+131,131.png,Write,write,Write,write,write,sweeping
+132,132.png,Read,read,Read,read,read,read
+133,133.png,Teach,teach,Teach,ancient man,teaching,teaching
+134,134.png,Cheer Girl,learn,Cheer Girl,cheer girl,cheer girl,cheer girl
+135,135.png,Think,think,Think,think,think,think
+136,136.png,Pray ,pray,Pray,pray,pray,pray
+137,137.png,Stickman,stickman,Walk,walk,walk,walk
+138,138.png,Skate,skate,Skate,skate,skating,skaing
+139,139.png,Shadow,rising,Rising,shadow ,foot push,hit
+140,140.png,Ancient,symbol,Ancient,fall,Lotus ,fall
+141,141.png,Trap,trap,Trap,trap,trap,trap
+142,142.png,Shield,protect,Protect,shield,shield,protect
+143,143.png,Balance,balance,Balance,balance,balance,balance
+144,144.png,Search,protect,Protect,search,search,search
+145,145.png,Paint,mason,Nippon Paint,paint,wall paint,teach
+146,146.png,Marvel,bow,Marvel,captain America ,bow,bow
+147,147.png,Old Man,man with stick,Old Man,old man,old men,old man
+150,150.png,Tower,tower,Tower,tower,transform,tower
+151,151.png,Weight,balance,Balance,weight,weight balance,weight
+152,152.png,Symbol,kill,Symbol,symbol,symbol,symbol
+153,153.png,Archer,archer,Archer,archer,archer,archer
+154,154.png,Weight,weight,Weight,balance,Weight,Weight
+155,155.png,Weight,weight,Weight,balance,Weight,Balance
+156,156.png,Plant,sac,Sac,  plant,Sac,Plant
+157,157.png,Harvest,tool,Harvest,harvest,Tool,Tool
+158,158.png,Food,balance,Food,eat,Food,Eat
+159,159.png,Fish,fish,Fish,fish,Fish,Fish
+160,160.png,Gym,split,Gym,gym,Split,Split
+161,161.png,Dress,smoke,Dress,bag,Bag,Bag
+165,165.png,Leaf,leaf,Leaf,leaf,Leaf,Leaf
+166,166.png,Spiral,spiral,Spiral,spiral,Spiral,Spiral
+167,167.png,headphone,headphone,headphone,headphone,headphone,headphone
+168,168.png,Armor,alien,Alien,armor,Alien,Alien
+169,169.png,Specs,hpsecs,Specs,specs glass,specs mirror,specs 
+170,170.png,Specs,specs,Specs,specs,specs mirror,specs 
+171,171.png,Radio,radio,Radio,radio,Radio,Radio
+172,172.png,Scale,balance,Scale,scale,Balance,Balance
+173,173.png,Kidney,kidney,Kidney,kidney,Kidney,Kidney
+175,175.png,Table Lamp,plant,Planr,table lamp,Plant,Table Lamp
+176,176.png,Sitting Man,tamil letter,Sitting Man,sitting man ,Sitting Man,Sitting Man
+177,177.png,Branch,branch,Branch,branch,Branch,branch
+178,178.png,Bench,bench,Bench,bench,Bench,Bench
+179,179.png,Compass,compass,Compass,compass,Compass,Compass
+180,180.png,Fish Bone,fish,Fish Bone,fish bone,Fish Bone,Fish Bone
+190,190.png,crab,crab,crabs,crab,crab,crab
+191,191.png,two crab,two crab,two crabs,crabs,two crabs,two crabs
+192,192.png,king crab,king crab,giant crab,crab,giant crab,hit crab
+193,193.png,octopus,octopus,spider,spider,spider,king crab
+194,194.png,fish,octopus,jelly fish,jelly fish,jelly fish,jelly fish
+195,195.png,crab,crab,crab,crab,crab,crab
+200,200.png,spectum,creature,creation.,infinity,creation,infinity
+201,201.png,loop.,bug,loop,loop,loop,loop
+202,202.png,ant,ant,infinity,infinity,DNA,DNA
+203,203.png,womb,worm,ant,ant,ant,ant
+204,204.png,choclate ,worm,wire,worm,wire,worm
+205,205.png,ghost,measure,ghost,star,star,star
+206,206.png,cell,ant,cell,cell,cell,cell
+207,207.png,ant row,ant, moth,moth,moth,moth
+208,208.png,butterfly ,bee,bee,butterfly,bee,bee
+209,209.png,love birds,butterfly,birds,bee,love birds ,bee
+215,215.png,spring,trad,spring,chain,spring,spring
+216,216.png,shade string,pen tip,tip,bubble,vapour,vapour 
+217,217.png,bottle,bamboo,bottle ,enclosure,bamboo ,bittle
+219,219.png,two fish ,two fish,two fish,fishes,two fish,two fish
+220,220.png,fish,fish,fish,fish,fish,fish
+221,221.png,Fish Tank,fish tank,Fish Tank,barrier,Barrier,Barrier
+222,222.png,Fish Tank,fish tank,Fish Pot,fish pot,Fish Pot,Fish Pot
+223,223.png,Fish ,fish,Fish,fish,Fish,Fish 
+224,224.png,Fish,fish,Fish,fish,Fish,Fish
+225,225.png,Fish in Strem,fish in river,Fish In River,fish in strem,FIsh in River,Fish in River
+226,226.png,Fish Seal,swim,Sweim,fish seal,Swim,Swim
+227,227.png,Fish,fish,Fish,fish,Fish,Fish
+228,228.png,Fish,fish,Fish,fish,Fish,Fish
+229,229.png,Fish,fish,Fish,component,Fish,Fish
+230,230.png,Fish,fish,Fish,fish,Fish,Fish
+231,231.png,Fish,fish,Fish,fish,Fish,Fish
+232,232.png,Fish,fish,Fish,fish,Fish,Fish
+233,233.png,Fish,fish,Fish,fish,Fish,Fish
+234,234.png,Fish,fish,Fish,fish,Fish,Fish
+235,235.png,Fish,fish,Fish,fish,Fish,Fish
+236,236.png,Fish,Fish,Fish,fish,Fish,Fish
+240,240.png,Image Map,Image Map,bell,tadpole,tadpole,Bell
+241,241.png,Light pin,Light Pin,light pin,seabug,light pin,pin
+242,242.png,Tafpole,Tafpole,tafpole,tadpole,tadpole ,tadpole 
+243,243.png,Whale,whale,whale,whale,pole,totem
+244,244.png,Dragon,Leaf,leaf,dragon,leaf,leaf
+250,250.png,Toke,fire,fire,token,token,token
+251,251.png,Stick,Stick,symbol,stick sign,stick,walk
+252,252.png,Curve,Curve,curve ,curve,curve,curve
+253,253.png,DNA,DNA,dna,curve,dna,dna
+255,255.png,Frog,Frog,frog,frog,frog,frog
+256,256.png,Fish,Jump,frog stick,scorpion,jump,frog
+257,257.png,Turtle,Turtle,turtle,woodpecker,turtle,tortoise
+258,258.png,Lizard,Lizard,lizard,lizard,lizard,lizard
+260,260.png,Duck,Duck,Duck,duck,Duck,Duck
+261,261.png,two duck,ducks,ducks,ducks,ducks,Ducks
+262,262.png,plant,plant,plant,baby plant,plant,plant
+263,263.png,swan,mosquito,swan,crow,swan,swan
+264,264.png,wood peacker,woodpecker,woodpecker,bee,woodpecker ,woodpecker 
+265,265.png,bird tree,bird ,bird,woodpecker,bird tree,tree
+266,266.png,bird,dinosaur,kiwi,kiwi,kiwi,kiwi
+267,267.png,splash,dinosaur,bird,dinosaur,bird,bird 
+268,268.png,honey bee,chicken,bird,bird,bird,bird 
+269,269.png,life cycle,turtle,cycle,turtle,lifecycle,lifecycle
+270,270.png,bird,bird ,bird,bird,bird,bird 
+271,271.png,chain,chiko,chain,bird,chain,chain
+272,272.png,bee,honey bee,bee,bee,bee,bee
+275,275.png,headset,bud,bud,mic,mic,mic
+276,276.png,bomb,bottle,bomb,ballon,bomb,bomb
+277,277.png,plant,mic,chip,mic,plant,plant
+278,278.png,mic,mic,chip,mic,chip,chip
+279,279.png,leg piece,cyclone,leg piece,tornado,leg piece,leg piece
+280,280.png,siocks,cyclone,socks,tornado,socks,socks
+281,281.png,disabled,steps,disabled,steps,disabled,steps
+285,285.png,brush,tower,brush,tower,brush,brush
+286,286.png,boil,boiling,boil,flask,boil,boil
+287,287.png,swan,duck,swan,chocolate,swan,swan
+290,290.png,cigarette,pipe,cigaret,brush,cigartee,cigaret
+291,291.png,clean,level,clean,pipe,pipe,clean
+292,292.png,sock,pipe,socks,socks,socks,socks
+293,293.png,slide,slide,rocket cracker,socks,rocket cracker,cracker
+294,294.png,brush,bird ,shower,shower,shower,shower
+295,295.png,cannon,cannon,cannon,cannon,cannon,canoon
+296,296.png,double cannon,double cannon,double cannon,double cannon,double cannon,double cannon
+297,297.png,pin chip,ray,pin,shower,pin,pin
+298,298.png,slide,slide,slide,shoe,slide,slide
+299,299.png,seal,seal,seal,seal,seal,seal
+300,300.png,,light,light,flash,light,light
+301,301.png,shower,shower,shower ,shower,shower ,shower 
+302,302.png,microscope,telescope,microscope,shower,microscope,microscope
+303,303.png,shower ,shower,shower,shower,shower ,shower 
+304,304.png,shower ,shower,shower ,shower,shower ,shower 
+305,305.png,shower ,shower,shower ,shower,shower ,shower 
+306,306.png,shower,shower,shower,shower,shower ,shower 
+307,307.png,microscope,highway,lane,road,highway,road
+308,308.png,telescope,cannon,telescope,torch,telescope,torch
+309,309.png,windmill,windmill,windmill,machine,windmill,windmill
+310,310.png,jellyfish,jelly fish,jelly fish,octopus,jelly fish,jelly fish
+311,311.png,root,bench,root,slave,root,root
+315,315.png,H,letter H,H,H,H,elephad
+316,316.png,signal,slide,signal,stairs,stairs,signal
+317,317.png,ladder,ladder,ladder,ladder ,ladder,ladder
+318,318.png,dam,dam,dam,reservoir,dam,dam
+319,319.png,connect,bridge,bridge,bridge,bridge,bridge
+320,320.png,dress,chair,dress,chair,dress,dress
+321,321.png,chairs,dining table,chairs,table chair,table,chairs
+322,322.png,doors,window,window,door,door,Table Lamp
+323,323.png,jail,balcony,jail,dining table,jail,jail
+324,324.png,device,chair,device,chair,device,device
+325,325.png,cot,cot,cot,cot,cot,cot
+326,326.png,window,window,window,window,window,window
+327,327.png,puzzle,entrance,puzzle,balcony,puzzle,puzzle
+328,328.png,veranda,water,veranda,veranda,veranda,veranda
+329,329.png,doors,jug,door,mug,door,mug
+330,330.png,eraser,chair,eraser,stool,eraser,stool
+335,335.png,cap,cake box,cap,gift ribbon,cap,cap
+336,336.png,butterfly,cap,butterfly,gift,butterfly,gift
+337,337.png,crown,crown,crown,crown,crown,crown
+338,338.png,M,m letter,M,M,M,M
+340,340.png,bed,dog,bed,bed,bed,bed
+341,341.png,cat,cat,cat,doll,cat,cat
+342,342.png,dog,dog,dog,cot,dog,dog
+343,343.png,cow,cow,cow,cow,cow,cow
+344,344.png,zebra,horse,zebra,horse,zebra,zebra
+345,345.png,sheep,dog,sheep,dog,sheep,dog
+346,346.png,girafee,zebra,giraffee,giraffe ,girafee,girafee
+347,347.png,dog,donkey,dog,donkey,dog,dog
+348,348.png,panittool,pointer,pointer,cat,paint tool,cat
+350,350.png,cork,insect,cork,ink pen nib,cork,cork
+351,351.png,nut,thread,njut,twist,nut,nut
+352,352.png,nib,pen nib,nib,pen tip,nib,nib
+353,353.png,drill,paint brush,brush,paint brush,drill,brush
+354,354.png,transformer,transformer,transformer,current post,transformer,post
+360,360.png,A,letter A,A,A,A,A
+361,361.png,entrance,bottle,entrance,tumbler on plate,entrance,bottle
+362,362.png,slingshot,tumbler,slingshot,tumbler,slingshot,bottle
+363,363.png,chairs,piano,chairs,table,chair,chairs
+365,365.png,flag,flag,flag,flag,flag,flag
+367,367.png,axe,axe,axe,flag,axe,axe
+368,368.png,hive,hive,hive,bee hive,bee hive,bee hive
+370,370.png,bow,rakhi,bow,candy,choclate,bow
+371,371.png,watch,resistor,Watching,watch,resitor,candy
+372,372.png,candy,loli pop,candy,mic,candy,mic
+373,373.png,fire stick,sprinkler,firestick,sprinkler ,lamp,stick
+374,374.png,spin top,top,spintop,spinning top,top,chip
+375,375.png,spinner,spinner,spineer,spinner,spinner,spinner
+380,380.png,heartine,heart,heart,heart,heartine,heartine
+381,381.png,double heart,two heart,double heart,hearts,double hearts,hearts
+382,382.png,spade,spade,spade,spade,leaf spade,spade
+383,383.png,slider,slider,ace,slide,ace,slider
+384,384.png,leaves,flies,leaves,fly,leaves,leaves
+385,385.png,fly,fly,fly,leaf,fly,ffly
+386,386.png,globe,table fan,fan,table fan,globe,globe
+387,387.png,web,wool,web,globe,web,globe
+388,388.png,dress,toy,fly,flies,dress,fly
+389,389.png,arrow,arrow,arrow,wind mill,arrows,arrow
+390,390.png,one arrow,single arrow,tower,arrow,arrows,arrow
+391,391.png,lollipop,pole,lollipop,pole,pole,lollipop
+392,392.png,line,stick,line,stick,line,stick
+393,393.png,road,street pole,pole,pole,road way,lane
+394,394.png,strem,uprooted plant,stream,street light,stream,light
+399,399.png,boxes,combs,box comb,two comb,comb,boxes
+400,400.png,1 box,1 comb,comb,comb,single comb,boxes
+401,401.png,combs,combs,combs,2 comb,2 combs,combs
+402,402.png,box,comb,box comb,comb,box,boxes
+403,403.png,crown,crown,crown,garden,crown,crown
+404,404.png,air,ink,burn,comb,burn,burn
+405,405.png,tower,pole,filter,filter,tower,pole
+406,406.png,empty stick,tree,stick,tree,tree,stick
+407,407.png,right antenna,antenna,right antenna,antenna,right antenna,antenna
+408,408.png,left antenna,antenna,left antenna,antenna,left antenna,left antenna
+409,409.png,traffic light,signal,traffic signal,signal,traffic signal,signal
+410,410.png,brush,comb,brush,tree,tree,brush
+411,411.png,xmas tree,xmas tree,xmas tree,xmas tree,xmastree,xmas tree
+412,412.png,sperm,stem,sperm,branch,sperm,sperm
+413,413.png,way,fence,way,antenna,way,way
+415,415.png,spoon,spatula,spoon,antenna,spoon,spoon
+416,416.png,light chip,broom stick,stick,spatula,stick light,chip
+417,417.png,combs,grill,comb,scale,comb,combs
+418,418.png,eb tower,tower,eb tower,tower,eb tower,tower
+420,420.png,stump,iron bar,stump,bar,stumps,Barrier
+421,421.png,saree fold,grill bar,saree fold,iron bar,bar,Barrier
+422,422.png,grid,fence,fence,grid,grid,bars
+423,423.png,jail,prison,jail,cage,jail,jail
+425,425.png,stump,bars,stump,stump,stumps,stump
+426,426.png,screen,curtain,screens,window,window,curtain
+427,427.png,cracker,mat,cracker,mat,fold,mat
+428,428.png,saree fold,saree,pins,barrier,thread,thread
+429,429.png,bars,bars,crakcer,stool,cracker,stump
+430,430.png,stump,plastic stump,Stump,bar,stumps,Grill
+435,435.png,Mirror Z,invert Z,Z,mirror z,Z,music note
+436,436.png,Z,italic Z,Z,Z,Z,alphabet
+440,440.png,Hook,hook,Hook,hook,Hook,seven
+441,441.png,Hook,double hook,hooks,hooks,Double hooks,number
+442,442.png,Pin,paper pin,Pin,hook,Hook,hook
+443,443.png,ETA,switch,Switch,Eta,Switch,switch
+444,444.png,Door latch,door latch,Joint,join unit,Joint,joint
+445,445.png,hook,anchor,anchor,hook,anchor,hook
+450,450.png,sign wave,sign wave,wave,wave,wave,wave
+451,451.png,sea,sea wave,sea,ocean wave,sea,EMW
+452,452.png,W,letter W,W,W,W,valve
+453,453.png,MC donalds,bold M,MC Donalds,mountain,M,mountain
+454,454.png,Saw blade,saw blade,Blade,blade,Blade,Graph
+455,455.png,Fan,origami,Fan,toxic,Toxic,Fan
+456,456.png,toxic,toxic,toxic,toxic,toxic,moving fan
+457,457.png,exhaust fan,exhaust fan with wire,exhaust fan,exhaust fan,exhaust fan,fan with wire
+458,458.png,fan,exhaust fan,fan speed,toxic,fan speed,Fan speed
+460,460.png,crackers,suction pump,crackers,cracker,pump,Pump
+461,461.png,tiger claw,tiger claw,blade,blade,mountain mirror,Mountian mirror
+462,462.png,triangle,triangle,mountain,mountain,triangle,mountain
+465,465.png,fish hook,fish hook,nail,nail,fish hook,nail
+466,466.png,A,"""A""",A,A,A,A
+467,467.png,A with Suffix,A with suffix,Avengers,avengers,Avengers,Avengers
+468,468.png,A with Suffix,A with suffix,A with Suffix,arun ice cream,A with Suffix,A with Suffix
+469,469.png,A,eeti,A,A,A,A
+470,470.png,A,A,A,A,A,A
+471,471.png,shape,shape,Shape,A,Shape,Shape
+472,472.png,angle,angle,Shape,A,A,A
+473,473.png,A,A,A,A,A,A
+474,474.png,A curve,A curve,A curve,A,A curve,A curve
+475,475.png,A,A,A,A,A,A
+479,479.png,Mountain,hills,Hills,mountain,Hills,Hill
+480,480.png,HIill,hill,hill,peak,Peak,Peak
+481,481.png,Hut,home,Hut,hut,Hut,Hut
+482,482.png,Slider,razor,Slider,slide,Slide,Slide
+483,483.png,lamda,lamda,ladder,ladder ,lamda,ladder
+484,484.png,Design A,design A,locator,locator,A design,locator
+490,490.png,Thumb,tusk,Thumb,ivory,Tusk,ivory
+491,491.png,Yacht,yacht,Yacht,yacht,Yacht,horn
+492,492.png,Horn,horn,Horn,horn,Horn,horn
+493,493.png,Teeth,teeth,Teeth,teeth,Teeth,claw
+494,494.png,Horn,horn,Horn,horn,Horn,claw
+495,495.png,Teeth,teeth,Teeth,fin,Fin,Teeth
+500,500.png,caution,peak,triangle,triangle,caution,caution
+501,501.png,hill,hill,hill,pyramid,hill,hill
+502,502.png,pyramid,pyramid,pyramid,triangle,pyramid,pyramid
+503,503.png,tower ,tower,tower,tower,tower,tower
+504,504.png,landline,termite,termite,telephone,landine,landline
+505,505.png,pencil,telephone,phone,telelphone,pencil,pencil
+510,510.png,charge,charger,pin,pin,pin,charger
+511,511.png,transistor,resistor,transistor,capacitor,tranistor,capacitor
+512,512.png,building,cracker,building ,bomb,building,cracker
+513,513.png,rocket,spark plug,plug,bike plug,rocket,rocket
+515,515.png,upward,up arrow,up,up,upward,up
+516,516.png,arrow mark,up arrow filled,arrow,up arrow,arrow mark,arrow
+517,517.png,stick,arrow,stick,arrow,stick,arrow
+518,518.png,ayurvedic,ayurvedic,ayurvedic,ayurvedic,tree house,tree house
+519,519.png,two arrow,double arrow,two arrow ,2 arrow,two arrow,two arrow
+520,520.png,post,eeti,eeti,javelin,post,javelin
+521,521.png,weapon,weapon,weapon,trisulam,weapon,Trishul
+525,525.png,box,junction,box,flag,box,Direction
+526,526.png,flag,ladder,chairs,box,chair combined,ladder
+527,527.png,flag,box,chairs,ladder ,chairs combined,ladder
+528,528.png,directions,bench,vortex,bench,tunnel ending,Design
+530,530.png,Sigma,alpha,Symbol,multiply,symbol,resting symbol
+531,531.png,band,ribbon,ribbon,ribbon,friends,2 people resting
+532,532.png,tilted pot,pot,pot,cross,vessel,sleep with comb
+533,533.png,kaleidoscope,drums,flower,drums,flower,flower
+534,534.png,folded cottage,alpha,folded seat,X,seat,sleep with socks
+535,535.png,Fan,DNA,sweeping,speaker,mouth side view,glove
+540,540.png,folded paper,sharp infinity,2-headed drum,infinity,drums,two triangles
+541,541.png,damaruk,fly,orbit,butterfly,elctron orbit,insect wings
+542,542.png,time hour glass,fish,sand clock,ural,auto horn,triangles
+543,543.png,time hour glass,ural,sand clock,infinity,meeting,triangle meeting
+544,544.png,hour glass,sand clock,sand clock,sand timer,hour glass,time sand glass
+545,545.png,horn,sound horn,horn,petromax,horn,sound system
+546,546.png,tea bag,wine glass,kite,challis,tea bag,hour glass
+550,550.png,tong,tong,holder,tong,tong,tong
+551,551.png,left tong,inverted tong,holder,mirror tong,tong left,tong curve
+552,552.png,two tong,double tong,dna,2 tong,two tong,two tong
+554,554.png,shade tong,table,wires,X,shape tong,tong X
+555,555.png,tong,tong,circuit,tong,tong ,tong
+556,556.png,tadpole,tong,axe,tong,pole,tadpole
+560,560.png,tong,tong,insect,tong,tong,tong
+561,561.png,insect,tong,spider,tong,spider ,spider
+562,562.png,cockroach,species,cockroach,insect,cockroach,insect
+563,563.png,symbol,drums,drums,shape,shape,shape
+564,564.png,cutter,tong,cutter,tong,cutter,tong
+565,565.png,twister,twister,twister,twister,twister,twister
+570,570.png,gift,linker,box,carrot,raddish,giftbox
+571,571.png,comb,roof top,antenna,antenna,comb,top
+572,572.png,bell,entry,bell,entrance,bell,open 
+573,573.png,bag,box,bag,parcel,bag,bag
+575,575.png,perfume,sketch pen,pen,click pen,perfume,bag
+576,576.png,candle,bowling side,candle,batter side,candle,bowling 
+577,577.png,spray,tower,spray,tower,spray,spray
+578,578.png,unit box,storage unit,unit ,tower,unitbox,tower
+579,579.png,temple,tall tower,top tower,pen nip,temple,nib
+585,585.png,pant ,tower,pant,arc,pant ,arc
+586,586.png,temple bell,temple,temple bell,shrine,bell church,bells
+590,590.png,plug,handle,plug,box,plug,box
+591,591.png,lift,elevator,elevator ,lift,lift,elevator 
+592,592.png,hydraulic,plant unit,lift,lift,hydraulic,hydraulic
+593,593.png,tv,Tv,Tv,Tv,pc,Tv
+595,595.png,coin ring,unit,coin ring,weight,rings,rings
+596,596.png,momentum,drums,drums ,drum,unit,momentum
+597,597.png,press,handle,gift,pot,pres,press box 
+599,599.png,books,bars,doors,tiles,files,stump
+600,600.png,glass ,wood piece,piece ,tiles,glass,glass
+601,601.png,door ,sim card,door,chip,entry,door 
+602,602.png,battery ,slim block,scale,scale,battery ,code
+603,603.png,battery ,cell,cell,card,cell,battery
+604,604.png,ladder,stack,battery,stack,stacking,cells
+605,605.png,ladderr,ladder,ladder,apartment,building,ladder
+610,610.png,scale,stand,scale,tower,pin,hieght scale
+611,611.png,hammer,mail box,hammer,mail box,mail box,mjolnir
+615,615.png,bamboo wall,grid,wall,calculator,lines,calculator
+616,616.png,electricity gird,window,grid + wire,flex,grid,open Door
+617,617.png,matrices,bed,matrix,bed,bed,matrix
+620,620.png,door,book,closet,book,door,book
+621,621.png,door,window,door,door,cupboard,fridge door
+622,622.png,door,pillar,door,window,door,closet
+623,623.png,fridge door,door,door,door,door,elevator 
+625,625.png,box,box,square,square,box,sqaure
+626,626.png,puzzle ,window,window,window,puzzle,puzzle
+627,627.png,lock,window,boxes,window,matrix,treasure box
+628,628.png,scenary,terrace,room layout,postcard,bed,painting
+630,630.png,pad,bytes,sheet,exam pad,bed sheet,exam pad
+631,631.png,slanted box,slanted box,chip,chip,chip,slanted box
+632,632.png,microprocessor,processor,processor,microprocessor,processor,microprocessor
+633,633.png,chip,chip,chip,chip,chip,chip
+634,634.png,mat,byte,mat,byte,byte,mat
+635,635.png,border line,border line,border line,border,border,border line
+636,636.png,shelf,cupboard,cupboard,shelf,cupboard,shelf
+637,637.png,board,plug point,plug point,board,plug point,board
+638,638.png,corner box,corner box,table tennis,table tennis,corner box,table tennis
+639,639.png,ground,ground,football ground,football ground,football ground,ground
+640,640.png,plug point,board,board,plug point,board,plug point
+641,641.png,mat,mat,door mat,door mat,mat,door mat
+642,642.png,football goal,football goal,football goal,football goal,football goal,football goal
+645,645.png,X,letter X,X,X,X,X
+646,646.png,xmark,symbol,X mark,x with dots,X divide ,divide
+647,647.png,astray.,cross,X line,X with line,X symbol,X symbol
+678,678.png,gps,location,map,direction,map,map
+679,679.png,X lane,capped X,cross X,boxed  cross,Cross X,Cross 
+680,680.png,modulo,XO board,rangoli,rangoli,modulo,kolam
+681,681.png,star,star,design,design,design,star
+682,682.png,toxic,poison,poison,toxic,poison,toxic
+683,683.png,spin wheel,pollen,spin wheel ,corona ,spin wheel,virus
+684,684.png,Life cycle,mark,life cycle,tadpole,life cycle,lifecycle
+685,685.png,X bar,X bar,No way,No way,No way,X bar
+686,686.png,X rod,X rod,X rod,X bar,X bar,X bar
+687,687.png,pattern,campfire,campfire,pattern,pattern,campfire
+688,688.png,muscle structure,muscle structure,muscle,muscle,muscle,muscle structure
+689,689.png,water insect,insect,insect,water insect,insect,water insect
+690,690.png,X,X symbol,X,X,X,X
+692,692.png,last,last,X mark,X mark,X mark,last
+693,693.png,number mark,X rope,X rope,number mark,X rope,number mark
+694,694.png,Aeroplane,plane,Aeroplane,plane,plane,Aeroplane
+697,697.png,three V,three V,three V,3 V,three V,three V
+698,698.png,two V,two V,two V,2 V,two V,two V
+699,699.png,U with lines,U with lines,2 U lines,2 U lines,U with lines,U with lines
+700,700.png,V,letter v,V,V,V,V
+702,702.png,U,dotted U,U,U shaped,U,U
+703,703.png,bullet ,pipe end,bullet,U with dots,bullets,U
+704,704.png,pen,pen tip,pen point,pen nib,pen nib,nib
+705,705.png,namam,mark,namam,namam,namam,namam
+706,706.png,testtube,synbol,testtube ,namam,test tube,test tube
+707,707.png,leaves,bowl,symbol,namam,leaf,throw
+708,708.png,throw,abstract symbol,throw ,V with rope,throw ,throwc
+709,709.png,down arrow,down arrow,down arrow,down arrow,down arrow,down arrow
+710,710.png,anchor ,ship anchor,anchor,anchor,anchor ,anchor 
+711,711.png,sandals,slipper,sandals,sandals,slipper,slipper
+712,712.png,circus,nail design,polish,nail polish,nail polish,nail
+713,713.png,tank,golf bat,tank,fish eye,Tank,fish tank
+714,714.png,nail,hand nail,nail,nail,nail,nail
+715,715.png,message ,beaker,mail,file,pad,mail
+716,716.png,eraser ,marker,marker,eraser,marker ,eraser
+717,717.png,door,mat,door ,balcony,mat,door
+718,718.png,dress,chain,dish,screen,chain,screen
+719,719.png,towel hanger,towel hanger,hanger,towel,hanger,dress 
+720,720.png,nib,pen nib,sketch,crayon,nib,sketch
+721,721.png,horn,brush,brush,horn,horn,brush
+725,725.png,inverted Y,inverted Y,inverted Y,inverted Y,inverted Y,inverted Y
+726,726.png,Y,letter Y,Y,Y,Y,Y
+727,727.png,flower,flower,rose,rose,rose,flower
+728,728.png,flower bouquet,flower,flower,flower bouquet,flower,flower bouquet
+729,729.png,lamp,night lamp,night lamp,lamp,night lamp,lamp
+731,731.png,bat,missile,bat,nuclear bomb,bat,missile
+732,732.png,cooking,cooking,cook,cook,cook,cooking
+733,733.png,urn,urn,urn,urn,urn,urn
+734,734.png,cook,cook,cooking,cooking,cooking,cook
+735,735.png,flame,fire,fire,flame,flame,fire
+736,736.png,fire,fire,flame,flame,fire,flame
+740,740.png,nose,tye,nose,tye,tye,nose
+741,741.png,linker,urn,urn,linker,linker,urn
+742,742.png,utensil,utensil,vessel,vessel,vessel,utensil
+743,743.png,chin,face chin,face chin,chin,face chin,chin
+744,744.png,soft chin,chin,chin,soft chin,chin,soft chin
+745,745.png,cartoon nose,cartoon nose,nose,nose,nose,cartoon nose
+746,746.png,game sleeve,thumb sleeve,game sleeve,game sleeve,thumb sleeve,thumb sleeve
+747,747.png,drill ,drill bit,drill ,drill ,drill bit,drill bit
+748,748.png,pen grip,pen grip,pen grip,pen grip,pen grip,pen grip
+749,749.png,shirt hanger,hanger,shirt hanger,shirt hanger,shirt hanger,hanger
+750,750.png,test tube,bended u ,bended u ,test tube,bended u ,test tube
+751,751.png,beaker,beaker,mock tail,mock tail,beaker,mock tail
+752,752.png, water headphone, water headphone,inverted headphone,inverted headphone,inverted headphone, water headphone
+753,753.png,wheel,wheel,pulley,pulley,pulley,wheel
+760,760.png,urn,urn,urn,urn,urn,urn
+761,761.png,symbol,symbol,mark,mark,symbol,mark
+762,762.png,pen nib,ink pen nib,ink pen nib,pen nib,pen nib,ink pen nib
+763,763.png,pencil tip,pencil lead,pencil tip,pencil lead,pencil lead,pencil tip
+764,764.png,pen cap hook,pen cap hook,cap hook,cap hook,pen cap hook,cap hook
+765,765.png,testtube stand,testtube stand,testtube holder,testtube holder,testtube holder,testtube holder
+766,766.png,stethoscope,wired mouse,stethoscope,stethoscope,wired mouse,wired mouse
+767,767.png,chain,curve V,chain,chain,curve V,curve V
+768,768.png,climber plant,climber plant,creeper,creeper,creeper,climber plant
+770,770.png,current post,current post,current post,current post,current post,current post
+772,772.png,current post,Eb line,current post,current post,Eb line,Eb line
+773,773.png, current post,Eb line,Eb line, current post, current post,Eb line
+775,775.png,chain,chain,headphone,headphone,chain,headphone
+776,776.png,curve ,curve ,curve ,curve,curve ,curve 
+777,777.png,alarm clock,umbrella,alarm clock,alarm clock,umbrella,umbrella
+778,778.png,headphones,headphones,umbrella,umbrella,headphones,umbrella
+780,780.png,U turn,U turn,U turn,u turn,U turn,U turn
+781,781.png,utensil,utensil,trade sign,trade sign,utensil,trade sign
+782,782.png,stone in pot,stone in pond ,stone in pot,stone in pot,stone in pot,stone in pot
+783,783.png,natutre shape,natutre shape,trade mark,trade mark,trade mark,natutre shape
+784,784.png,three tree,three tree,three tree,3 Tree,three tree,three tree
+785,785.png,3 plane,three plane ,3 plane,3 plane,3 plane,3 plane
+786,786.png,triplet tree,triplet tree,triplet tree,3 Tree,triplet tree,triplet tree
+790,790.png,egg,egg,egg,egg,egg,egg
+791,791.png,eggs,2 egg,eggs,two eggs,eggs,eggs
+792,792.png,eye,eye,eye,eye symbol,eye,eye
+793,793.png,bend,belt,watch,watch,bend,watch
+794,794.png,cockroach,insect,cockroach,bug,cockroach ,bug
+795,795.png,coconut,stone,stone ,pebble,coconut,coconut
+796,796.png,filler,whistle,gernade,gernade,gernade,bomb
+797,797.png,fish,crab,rock crab,rock crab,crab,fish
+798,798.png,fish,rock crab,crab,crab,fish,crab
+799,799.png,mangos,two crab,mangos ,crabs,mangos ,mangos
+801,801.png,algae,insect,algae,algae,insect,insect
+803,803.png,insect egg,flower bud,flower bud,insect egg,flower bud,insect egg
+804,804.png,cactus,cactus,cactus,cactus,cactus,cactus
+805,805.png,mark,symbol,mark,symbol,mark,symbol
+806,806.png,pokemon,pokemon,pokemon,pokemon,pokemon,pokemon
+807,807.png,shield,shield,shield,shield,shield,shield
+808,808.png,avacado,butter fruit,avacado,avacado,butter fruit,butter fruit
+809,809.png,egg,egg,pearl shell,pearl shell,egg,pearl shell
+810,810.png,omlete,omlete,bulls eye,bulls eye,omlete,bulls eye
+811,811.png,flight mode,flight mode,flight mode,flight,flight,flight
+812,812.png,butter fruit,Avacado,butter fruit,butter fruit,Avacado,Avacado
+813,813.png,evil eye,eye,evil eye,evil eye,eye,eye
+814,814.png,mark,logo,logo,mark,logo,mark
+815,815.png,eye ball,eye ball,eye ball,eye ball,eye ball,eye ball
+816,816.png,symbol,mark,mark,symbol,mark,symbol
+817,817.png,ring,ring,sweet potato,sweet potato,ring,sweet potato
+818,818.png,hospital,aim,pharmacy,target,pharmacy,aim
+820,820.png,wheel,wheel,chakra,wheel,chakra,wheel
+821,821.png,2 chakra,2 chakra,2 wheel ,2 wheel ,2 chakra,2 wheel 
+822,822.png,wheel,chakra in frame,chakra in frame,wheel,chakra in frame,wheel
+823,823.png,chrome,chrome,chrome,google chrome,chrome,chrome
+824,824.png,dinosaur egg,ancient egg,ancient egg,dinosaur egg,ancient egg,dinosaur egg
+825,825.png,pineapple,thread ball,thread ball,pineapple,thread ball,pineapple
+826,826.png,coconut,coconut,coconut,coconut,coconut,coconut
+827,827.png,gas cyclinder,petromax,gas cyclinder,gas cyclinder,petromax,petromax
+828,828.png,energy saver,power saver icon,energy saver,energy saver,power saver icon,power saver icon
+829,829.png,lemon,lemon,lemon,lemon,lemon,lemon
+830,830.png,plug pin,plug pin,rugby ball,rugby ball,plug pin,rugby ball
+831,831.png,seed,seed,seed,seed,seed,seed
+832,832.png,leaf,egg,spone,egg shape,shape,egg
+833,833.png,Lotus leaf,rugby ball,ball,rugby ball,volley ball,egg
+834,834.png,leaf ,leaf,leaf,banana leaf,leaf,leaf
+835,835.png,beetroot ,potato,egg,egg,coconut,coconut
+836,836.png,slice ,fruit slicing,slice ,ballon,Slicing,Slicing
+837,837.png,seed,coffee seed,seeds,coffee bean,bean,seed
+838,838.png,leaf,leaf,leaf,leaf,leaf,leaf
+840,840.png,venns,venn diagram,venns,venn diagram,venn diagram,venn
+841,841.png,intersection,intersection,intersection,intersection ,intersection,intersection
+842,842.png,pearl sheel,broken eggs,broken eggs,pearl sheel,pearl sheel,broken eggs
+843,843.png,venn diagram,venn diagram,venn diagram,venn diagram,venn diagram,venn diagram
+844,844.png,apple,green apple,apple,apple,green apple,green apple
+845,845.png,broken egg,pearl shell,pearl shell,broken egg,pearl shell,broken egg
+850,850.png,kite,kite,diamond,diamond,diamond,kite
+851,851.png,kite,kite,kite,kite,kite,kite
+852,852.png,kite,kite,kite,kite,kite,kite
+853,853.png,junction,circuit,circuit,junction,circuit,junction
+854,854.png,rhombus,diamond,diamond,rhombus,diamond,rhombus
+855,855.png,kite,kite,kite,kite,kite,kite
+856,856.png,kajukatri,sweet,sweet,kajukatri,sweet,kajukatri
+857,857.png,paint,pillow,pillow,paint,pillow,paint
+858,858.png,antenna,antenna,tower,tower,antenna,tower
+859,859.png,flag,flag,flag,flag,flag,flag
+860,860.png,cap,cap,cap,cap,cap,cap
+861,861.png,square,door mat,door mat,square,square,door mat
+862,862.png,pin,pin,pin,pin,pin,pin
+863,863.png,notepad,notepad,exam pad,exam pad,notepad,exam pad
+864,864.png,flower vase,flower bouquet,flower bouquet,flower vase,flower vase,flower vase
+865,865.png,bug,bug,insect ,insect ,insect ,bug
+866,866.png,raddish,beetroot,beetroot,raddish,beetroot,raddish
+868,868.png,newspapper,pamplet,pamplet,newspapper,pamplet,newspapper
+869,869.png,kite,kite,kite,kite,kite,kite
+870,870.png,gameboard,diamond,gameboard,gameboard,diamond,diamond
+871,871.png,rhombus,diamond,diamond,rhombus,rhombus,diamond
+872,872.png,sweet,kajukatri,kajukatri,sweet,sweet,kajukatri
+873,873.png,door mat,door mat,mat,mat,door mat,mat
+874,874.png,chocolate,eraser,chocolate,chocolate,eraser,eraser
+875,875.png,terrace,roof,terrace,terrace,roof,roof
+876,876.png,clock,place marker,clock,clock,place marker,place marker
+877,877.png,design,design,design,design,design,design
+878,878.png,diamond,diamond,carpet,carpet,diamond,carpet
+879,879.png,ludu board,game board,ludu board,ludu board,game board,game board
+880,880.png,mat,carpet,carpet,mat,mat,carpet
+890,890.png,bow,bow,bow,bow,bow,bow
+891,891.png,D,letter D,D,D,D,D
+892,892.png,bow with arrow,bow with arrow,bow with arrow,bow and arrow,bow with arrow,bow with arrow
+893,893.png,2 bow arrow,two bow arrow,2 bow arrow,2 bow arrow,2 bow arrow,2 bow arrow
+894,894.png,cherry,cherry,cherry,fruit,cherry,cherry
+895,895.png,bow with arrow,bow with arrow,bow with arrow,bow and arrow,bow with arrow,bow with arrow
+896,896.png,curve,curve,curve,curve,curve,curve
+900,900.png,close bracket,close bracket,curly bracket,curly bracket,close bracket,curly bracket
+901,901.png,boat,boat,boat,boat,boat,boat
+902,902.png,hair follice,hair,hair follice,hair follice,hair follice,hair follice
+903,903.png,pollen grain,pollen grain,pollens,pollens,pollen grain,pollens
+904,904.png,two close brackets,two close brackets,2 curly braces,2 curly braces,two close brackets,2 curly braces
+905,905.png,2 curly braces,2 curly braces,2 curly braces,2 brackets,2 brackets,2 brackets
+906,906.png,X,x letter,X,x,X,X
+907,907.png,sand timer,bamboo stool,sand timer,sand timer,bamboo stool,bamboo stool
+908,908.png,wave signals,wave signals,signal waves,signal waves,wave signals,signal waves
+909,909.png,beads,beads,beads,beads,beads,beads
+910,910.png,curve,arc,arc,curve,curve,arc
+911,911.png,worm,earthworm,worm,worm,earthworm,earthworm
+918,918.png,necklace,chain,chain,necklace,chain,chain
+919,919.png,bangle,bracelet,bracelet,bangle,bangle,bracelet
+920,920.png,belt,watch,belt,belt,watch,belt
+921,921.png,watch,belt,belt,watch,belt,watch
+922,922.png,arc,curve,curve,arc,curve,arc
+923,923.png,boomerang,watch strap,boomerang,boomerang,watch strap,watch strap
+924,924.png,ring worm,ring worm,worm,worm,worm,ring worm
+925,925.png,thunder,curve,thunder,thunder,curve,curve
+926,926.png,river bed,river,river bed,river bed,river,river bed
+927,927.png,river,river,river,river,river,river
+928,928.png,waterfall,waterfall,slide,waterfall,waterfall,slide
+930,930.png,UFO,mushroom,Mushroom,UFO,Mushroom,UFO
+931,931.png,castle,fingerprint,castle,castle,Fingerprint,castle
+932,932.png,rocket,hut,hut,rocket,hut,rocket
+940,940.png,fish with crane,fish with crane,fish with crane,fish and crane,fish with crane,fish with crane
+942,942.png,fish with bird,fish with bird,fish with bird,fish with bird,fish with bird,fish with bird
+943,943.png,fish and duck,fish and duck,fish and duck,fish with duck,fish and duck,fish and duck
+944,944.png,fish and click pen,fish and perfume,fish and click pen,fish and click pen,fish and click pen,fish and click pen
+945,945.png,wheel with pole,wheel with poles,wheel with pool,cart wheel,cart wheel,cart wwheel
+946,946.png,Watch,bracelet and watch,Bracelet,belt and watch,Watch,Bracelet
+947,947.png,Saturn,saturn and planets,Saturn,saturn and satellite,State,Saturn
+950,950.png,Flag,flag,Flag,tooth brush,Flag,flag
+951,951.png,robot,robot,robot,robot,man,man 
+952,952.png,Duck coin,duck coin,Duck badge,duck badge,Duck badge,Duck badge
+953,953.png,Mouse,lizard,Mouse,mouse,Lizard,Lizard
+954,954.png,Reptile,reptile,Cockroach,chameleon,Reptile,Cockroach
+955,955.png,Stool,stool,chair,chair,Stool,Chair
+956,956.png,Plough,plough,pick mattock,pick mattock,plough,pick mattock
+957,957.png,Opened Tin,opened tin,Opened Tin,open tin,Opened Tin,Opened Tin
+958,958.png,crane,shower,Shower,crane,Shower,Crane
